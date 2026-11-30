@@ -1,0 +1,5 @@
+"index","label","slope_mean","log_rel_rmse","abs_rel_bias","spearman_slope"
+"spp","Subjects per parameter (N/k)",0.916,0.988,0.944,0.929
+"epp_rarest","Rarest-category EPP (N*min(pi)/k)",0.736,0.82,0.765,0.849
+"epp_worst","Worst-cut EPP (N*p_min/k)",0.695,0.709,0.632,0.803
+"ess_pp","Effective sample size per parameter (N*(1-sum(pi^3))/k)",0.933,0.997,0.953,0.93

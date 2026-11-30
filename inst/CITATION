@@ -1,0 +1,9 @@
+bibentry(
+  bibtype = "Manual",
+  title   = "SampleMultiCat: Sample Size Calculation for Ordinal and Multinomial Regression Models",
+  author  = person("Victor J.", "Vera-Ponce"),
+  year    = "2026",
+  note    = paste("R package version", meta$Version),
+  url     = "https://github.com/VicVePo/SampleMultiCat",
+  header  = "To cite SampleMultiCat in publications, please use:"
+)

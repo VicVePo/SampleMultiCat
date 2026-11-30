@@ -1,2 +1,11 @@
 ^SampleMultiCat\.Rproj$
 ^\.Rproj\.user$
+^\.github$
+^simulation$
+^LICENSE\.md$
+^cran-comments\.md$
+^CITATION\.cff$
+^\.zenodo\.json$
+^desktop\.ini$
+desktop\.ini$
+^README\.Rmd$
