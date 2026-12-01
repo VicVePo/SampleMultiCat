@@ -1,6 +1,6 @@
 # SampleMultiCat 1.0.0
 
-First release prepared for CRAN and archived with a DOI.
+First tagged release (v1.0.0) on GitHub, prepared to CRAN standards.
 
 ## New features
 
