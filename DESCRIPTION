@@ -1,21 +1,33 @@
 Package: SampleMultiCat
-Title: Sample Size Calculation for Ordinal and Multinomial Outcomes
-Version: 0.5.0
-Authors@R: 
-    person('Victor J.', 'Vera-Ponce', email = 'victor_jvp@hotmail.com', role = c('aut', 'cre'))
-Description: Bilingual (English/Spanish) calculator for sample size in regression
-    models with polytomous outcomes. Supports proportional odds ordinal logistic
-    regression (using worst cumulative cut EPP approach) and multinomial logistic
-    regression (using EPPm criterion from de Jong et al. 2019). The parameter k
-    refers to total regression parameters (degrees of freedom), not the number
-    of variables. Includes optional power-based calculations via Hmisc::posamsize
-    and post-hoc validation of effective EPP/EPPm for published studies.
+Title: Sample Size Calculation for Ordinal and Multinomial Regression Models
+Version: 1.0.0
+Authors@R:
+    person('Victor J.', 'Vera-Ponce', email = 'victor_jvp@hotmail.com',
+           role = c('aut', 'cre'),
+           comment = c(ORCID = '0000-0003-4075-9049'))
+Description: Sample size calculations for regression models with polytomous
+    outcomes. For proportional odds ordinal logistic regression, an events per
+    parameter (EPP) criterion is evaluated at the most unbalanced cumulative
+    cut-point, with an optional power-based calculation for a minimum odds
+    ratio following Whitehead (1993) <doi:10.1002/sim.4780122404>. For
+    multinomial logistic regression, the package implements the EPPm criterion
+    of de Jong et al. (2019) <doi:10.1002/sim.8063> and the minimum sample
+    size criteria of Pate et al. (2023) <doi:10.1177/09622802231151220>. A
+    descriptive post hoc summary of the effective EPP/EPPm of completed
+    studies and bilingual (English/Spanish) output are also provided.
 License: MIT + file LICENSE
+URL: https://github.com/VicVePo/SampleMultiCat
+BugReports: https://github.com/VicVePo/SampleMultiCat/issues
 Encoding: UTF-8
-Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
+Language: en-US
+Roxygen: list(markdown = FALSE)
 Depends: R (>= 4.0.0)
 Imports:
     stats,
+    utils,
     Hmisc
-LazyData: true
+Suggests:
+    testthat (>= 3.0.0),
+    pmsampsize
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0

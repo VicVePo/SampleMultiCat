@@ -1,0 +1,8 @@
+date: 2026-11-30 09:05
+n_rep: 1000
+n_cores: 13
+n_val: 10000
+base_seed: 20261130
+elapsed_min: 47
+R: R version 4.6.1 (2026-06-24 ucrt)
+ordinal: 2026.7.26

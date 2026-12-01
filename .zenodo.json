@@ -1,0 +1,27 @@
+{
+  "title": "SampleMultiCat: Sample Size Calculation for Ordinal and Multinomial Regression Models",
+  "upload_type": "software",
+  "description": "R package for sample size calculation in regression models with polytomous outcomes: worst-cut events per parameter (EPP) criterion and power-based calculation for proportional odds ordinal models; EPPm (de Jong et al. 2019) and the criteria of Pate et al. (2023) for multinomial models; descriptive post hoc summary of effective EPP/EPPm. Bilingual (English/Spanish) output.",
+  "creators": [
+    {
+      "name": "Vera-Ponce, Victor J.",
+      "orcid": "0000-0003-4075-9049",
+      "affiliation": "Universidad Nacional Toribio Rodriguez de Mendoza de Amazonas"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "sample size",
+    "ordinal regression",
+    "multinomial regression",
+    "events per parameter",
+    "R package"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/VicVePo/SampleMultiCat",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
